@@ -14,9 +14,9 @@
 
 ### 折腾过的东西
 
+- **[ThreeEarth](https://github.com/0xing1/ThreeEarth)**（[在线体验](https://0xing1.github.io/ThreeEarth/)）：基于 `Three.js / WebGL` 的零构建 3D 全球环境态势感知平台，接入免 Key 实时地震、山火、城市 AQI 与任意点位气象查询。
 - **AI 辅助 3D 建模管线**：打通 Agent ↔ Blender / FreeCAD MCP 链路，用 Python 参数化脚本完成构建、修复与多格式导出。
 - **JobSource（私有）**：多源采集与检索服务，做了失败兜底防误删、Node / Rust 双跑对账与自动化巡检。
-- **ThreeEarth**：基于 `Three.js / WebGL` 的纯前端 3D 地球可视化，支持多图层态势展示与性能优化。
 
 ### 技术栈
 
