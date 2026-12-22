@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" width="900" height="184" role="img" aria-label="0xing1 — AI Agent Engineering and Interactive 3D Visualization">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="65%" stop-color="#101826"/>
+      <stop offset="100%" stop-color="#0c1522"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#334155" stroke-width="0.6" opacity="0.28"/>
+    </pattern>
+    <clipPath id="card">
+      <rect x="0.5" y="0.5" width="899" height="183" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="184" fill="url(#bg)"/>
+    <rect width="900" height="184" fill="url(#grid)"/>
+    <rect width="900" height="184" fill="url(#glow)"/>
+
+    <!-- Subtle orbital & tokamak-inspired vector geometry on the right -->
+    <g transform="translate(742, 92)" fill="none">
+      <circle r="112" stroke="#38bdf8" stroke-opacity="0.14" stroke-width="1"/>
+      <circle r="80" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+      <ellipse rx="96" ry="34" transform="rotate(-18)" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.2"/>
+      <ellipse rx="96" ry="34" transform="rotate(24)" stroke="#64748b" stroke-opacity="0.32" stroke-width="1"/>
+      <circle r="24" stroke="url(#accent)" stroke-width="1.5" stroke-opacity="0.7"/>
+      <circle r="5" fill="#38bdf8"/>
+      <circle cx="88" cy="-26" r="3" fill="#2dd4bf"/>
+      <circle cx="-74" cy="36" r="2.5" fill="#93c5fd" opacity="0.8"/>
+    </g>
+
+    <!-- Left accent rule -->
+    <rect x="44" y="44" width="3" height="96" rx="1.5" fill="url(#accent)"/>
+
+    <!-- Kicker -->
+    <text x="64" y="59" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="11.5" letter-spacing="2.6" fill="#7dd3fc">ENGINEER PROFILE</text>
+
+    <!-- Wordmark -->
+    <text x="64" y="106" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="42" font-weight="700" letter-spacing="0.5" fill="#f8fafc">0xing1</text>
+
+    <!-- Concise positioning line -->
+    <text x="64" y="136" font-family="'Microsoft YaHei', 'PingFang SC', 'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.6">AI Agent &#x5DE5;&#x7A0B;&#x5316;  &#x00B7;  MCP &#x5DE5;&#x5177;&#x94FE;&#x96C6;&#x6210;  &#x00B7;  WebGL / Three.js</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="183" rx="14" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>
